@@ -1,0 +1,30 @@
+[
+    {
+        "id": 1,
+        "name": "Homard thermidor",
+        "price": "200$",
+        "image": "/images/Homard-thermidor.jpg",
+        "rating": 4
+    },
+    {
+        "id": 2,
+        "name": "Filet de bœuf Rossini",
+        "price": "200$",
+        "image": "/images/Filet-de-bœuf-Rossini.jpg",
+        "rating": 5
+    },
+    {
+        "id": 3,
+        "name": "Tournedos de canard aux morilles",
+        "price": "200$",
+        "image": "/images/Tournedos-de-canard-aux-morilles.jpg",
+        "rating": 3
+    },
+    {
+        "id": 4,
+        "name": "Saumon en croûte de sel",
+        "price": "200$",
+        "image": "/images/saumon-en-croute-de-sel (1).jpeg",
+        "rating": 4
+    }
+]

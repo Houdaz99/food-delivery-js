@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services | L'Excellence</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+    <script src="auth.js" defer></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <script src="main.js" defer></script>
+     <script src="protect.js" defer></script>
+    
+</head>
+
+<body>
+
+    <header>
+
+        <nav class="navbar flex between wrapper">
+            <a href="index.html" class="logo">L'Excellence.</a>
+
+            <ul class="navlist flex gap-3" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="about.html">About us</a></li>
+                <li><a href="contact.html" class="active">Contacts</a></li>
+            </ul>
+
+            <div class="desktop-action flex gap-2">
+                <a href="#" class="cart-icon">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <span class="cart-value">0</span>
+                </a>
+
+                <!-- Bouton Sign In desktop -->
+
+                <a href="signin.html" class="btn" id="signInBtn">
+                    Sign in &nbsp;<i class="fa-solid fa-arrow-right-from-bracket"></i>
+                </a>
+
+                <!-- Bouton Logout -->
+                <a href="#" class="btn" id="logoutBtn" style="display:none">
+                    Logout &nbsp;<i class="fa-solid fa-arrow-right-from-bracket"></i>
+                </a>
+
+                <a href="#" class="humberger">
+                    <i class="fa-solid fa-bars"></i>
+                </a>
+            </div>
+
+            <ul class="mobile-menu">
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Menu</a></li>
+                <li><a href="#">Services</a></li>
+                <li><a href="#">About us</a></li>
+                <li><a href="#">Contacts</a></li>
+
+                <!-- Bouton Sign In mobile -->
+                <a href="signin.html" class="btn" id="signInBtnMobile">
+                    Sign in &nbsp;<i class="fa-solid fa-arrow-right-from-bracket"></i>
+                </a>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="wrapper p-top ">
+
+        <!-- SECTION INTRO -->
+        <section class="text-center">
+            <h5>our services</h5>
+            <h2 style="line-height:1.2;">Exceptional Services, Refined Taste</h2>
+            <p class="para m-auto">
+                At L'Excellence, we offer more than food delivery —
+                we deliver a premium culinary experience crafted with elegance and precision.
+            </p>
+        </section>
+
+        <!-- SERVICES PRINCIPAUX -->
+        <section class="flex mt-4 gap-4" style="flex-wrap:wrap;">
+            <div class="service-card text-center" style="flex:1; min-width:250px;">
+                <img src="images/easy-to-order.png" width="80">
+                <h3>Easy Ordering</h3>
+                <p>A seamless ordering experience designed for comfort and simplicity.</p>
+            </div>
+
+            <div class="service-card text-center" style="flex:1; min-width:250px;">
+                <img src="images/fast-delivery.png" width="80">
+                <h3>Fast & Secure Delivery</h3>
+                <p>Your meals delivered fresh, on time, with absolute care.</p>
+            </div>
+
+            <div class="service-card text-center" style="flex:1; min-width:250px;">
+                <img src="images/best-quality.png" width="80">
+                <h3>Premium Quality</h3>
+                <p>Only the finest ingredients, prepared by professional chefs.</p>
+            </div>
+        </section>
+
+        <!-- SECTION LUXE DETAILS -->
+        <section class="flex mt-5 gap-4 align-center" style="flex-wrap:wrap; align-items:center; padding:4rem; 
+                background: linear-gradient(120deg, #FFFDF7, #FCF1CC);
+                border-radius:3rem; box-shadow:0 15px 40px rgba(0,0,0,0.08);">
+
+            <!-- TEXTE -->
+            <div class="content" style="flex:1; min-width:300px;">
+                <h5 style="letter-spacing:.25rem; color:var(--gold-finger); text-transform:uppercase;">Why Choose Us
+                </h5>
+                <h2 style="line-height:1.2; font-size:3rem; margin:1rem 0;">A Luxury Food Philosophy</h2>
+                <p class="para" style="color:#444; font-size:1.2rem;">
+                    Every dish is designed to reflect refinement, balance, and excellence.
+                    From ingredient selection to final presentation, quality is our signature.
+                </p>
+
+                <ul class="service-list"
+                    style="margin-top:2rem; font-size:1.15rem; line-height:2rem; color:#555; list-style:none; padding-left:0;">
+                    <li style="margin-bottom:1rem;">
+                        <span
+                            style="color:var(--gold-finger); font-weight:bold; margin-right:.7rem;">✔</span>Handcrafted
+                        gourmet meals
+                    </li>
+                    <li style="margin-bottom:1rem;">
+                        <span style="color:var(--gold-finger); font-weight:bold; margin-right:.7rem;">✔</span>High-end
+                        presentation
+                    </li>
+                    <li style="margin-bottom:1rem;">
+                        <span style="color:var(--gold-finger); font-weight:bold; margin-right:.7rem;">✔</span>Trusted
+                        chefs & premium kitchens
+                    </li>
+                    <li>
+                        <span
+                            style="color:var(--gold-finger); font-weight:bold; margin-right:.7rem;">✔</span>Personalized
+                        customer service
+                    </li>
+                </ul>
+            </div>
+
+            <!-- IMAGE -->
+            <div class="image-container" style="flex:1; min-width:300px; position:relative;">
+                <div
+                    style="position:relative; border-radius:2.5rem; overflow:hidden; box-shadow:0 25px 60px rgba(0,0,0,0.1);">
+                    <img src="images/front.png" alt="Luxury service"
+                        style="width:100%; height:auto; display:block; transition:transform .5s; object-fit:cover;">
+                    <div
+                        style="position:absolute; inset:0; background:linear-gradient(0deg, rgba(0,0,0,0.1), transparent); border-radius:2.5rem;">
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+
+        <!-- SECTION EXPERIENCE -->
+        <section class="text-center mt-5" style="padding:5rem 0; background:var(--hint-yellow); border-radius:2rem;">
+            <h5>our promise</h5>
+            <h2 style="line-height:1.2;">An Experience Beyond Taste</h2>
+            <p class="para m-auto" style="max-width:700px;">
+                We believe luxury lies in the details.
+                Every order is treated as a unique experience, crafted to satisfy the most refined tastes.
+            </p>
+            <img src="images/service-lux.png" alt="Luxury Experience"
+                style="margin-top:3rem; width:80%; max-width:700px; border-radius:2rem; box-shadow:0 25px 70px rgba(0,0,0,0.1);">
+        </section>
+           
+       
+       <div class="cart-tab">
+            <h4>Your Cart</h4>
+            <div class="cart-list">
+                <!-- Les items du panier seront générés par JS -->
+            </div>
+            <div class="total-container">
+                <h4>Total:</h4>
+                <h4 class="cart-total">0.00$</h4>
+            </div>
+            <div class="btn-container flex gap-2">
+                <a href="#" class="btn close-btn">Close</a>
+                <a href="#" class="btn">Check Out</a>
+            </div>
+        </div>
+
+
+    </main>
+
+</body>
+
+</html>

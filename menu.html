@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu | L'Excellence</title>
+
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <script src="auth.js" defer></script>
+    <script src="protect.js" defer></script>
+    <script src="main.js" defer></script>
+
+    <!-- ===== STYLE LUXE MENU ===== -->
+    <style>
+        main.wrapper {
+            padding-top: 6rem;
+        }
+
+        main.wrapper h2 {
+            text-align: center;
+            font-size: 3.5rem;
+            color: var(--lead);
+            margin-bottom: 0.5rem;
+            letter-spacing: 1px;
+        }
+
+        main.wrapper .para {
+            text-align: center;
+            max-width: 600px;
+            margin: 0 auto 4rem;
+            font-size: 1.1rem;
+            color: gray;
+        }
+
+        .menu-cards {
+            gap: 2rem;
+        }
+
+        .order-card {
+            max-width: 260px;
+            padding: 0.8rem;
+        }
+
+        .order-card .card-image img {
+            height: 180px;
+        }
+
+        .order-card h4 {
+            font-size: 1.4rem;
+            margin-top: 1rem;
+        }
+
+        .order-card .price {
+            font-size: 1.3rem;
+            margin: 0.8rem 0 1.5rem;
+        }
+
+        .order-card .btn {
+            padding: 0.6rem 1.6rem;
+            font-size: 0.95rem;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- ================= HEADER ================= -->
+    <header>
+
+        <nav class="navbar flex between wrapper">
+            <a href="index.html" class="logo">L'Excellence.</a>
+
+            <ul class="navlist flex gap-3" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="about.html">About us</a></li>
+                <li><a href="contact.html" class="active">Contacts</a></li>
+            </ul>
+
+            <div class="desktop-action flex gap-2">
+                <a href="#" class="cart-icon">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <span class="cart-value">0</span>
+                </a>
+
+                <!-- Bouton Sign In desktop -->
+
+                <a href="signin.html" class="btn" id="signInBtn">
+                    Sign in &nbsp;<i class="fa-solid fa-arrow-right-from-bracket"></i>
+                </a>
+
+                <!-- Bouton Logout -->
+                <a href="#" class="btn" id="logoutBtn" style="display:none">
+                    Logout &nbsp;<i class="fa-solid fa-arrow-right-from-bracket"></i>
+                </a>
+
+                <a href="#" class="humberger">
+                    <i class="fa-solid fa-bars"></i>
+                </a>
+            </div>
+
+            <ul class="mobile-menu">
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Menu</a></li>
+                <li><a href="#">Services</a></li>
+                <li><a href="#">About us</a></li>
+                <li><a href="#">Contacts</a></li>
+
+                <!-- Bouton Sign In mobile -->
+                <a href="signin.html" class="btn" id="signInBtnMobile">
+                    Sign in &nbsp;<i class="fa-solid fa-arrow-right-from-bracket"></i>
+                </a>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- ================= MAIN ================= -->
+    <main class="wrapper p-top">
+        <h2>Our Menu</h2>
+        <p class="para">Discover our luxury dishes.</p>
+
+        <!-- CART -->
+        <div class="cart-tab">
+            <h4>Your Cart</h4>
+            <div class="cart-list"></div>
+
+            <div class="total-container">
+                <h4>Total:</h4>
+                <h4 class="cart-total">$0.00</h4>
+            </div>
+
+            <div class="btn-container flex gap-2">
+                <a href="#" class="btn close-btn">Close</a>
+                <a href="#" class="btn">Check Out</a>
+            </div>
+        </div>
+
+        <!-- PRODUITS -->
+        <div class="menu-cards card-list flex gap-2"></div>
+        <div class="cart-tab">
+            <h4>Your Cart</h4>
+            <div class="cart-list">
+                <!-- Les items du panier seront générés par JS -->
+            </div>
+            <div class="total-container">
+                <h4>Total:</h4>
+                <h4 class="cart-total">0.00$</h4>
+            </div>
+            <div class="btn-container flex gap-2">
+                <a href="#" class="btn close-btn">Close</a>
+                <a href="#" class="btn">Check Out</a>
+            </div>
+        </div>
+    </main>
+
+</body>
+
+</html>

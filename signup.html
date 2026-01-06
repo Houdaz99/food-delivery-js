@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up | L'Excellence</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <main class="wrapper flex-center" style="min-height:100vh; flex-direction:column;">
+        <h1>Sign Up</h1>
+        <form class="auth-form flex flex-column" style="gap:1.5rem; width:100%; max-width:400px;">
+            <input type="text" placeholder="Full Name" required>
+            <input type="email" placeholder="Email" required>
+            <input type="password" placeholder="Password" required>
+            <button type="submit" class="btn">Sign Up</button>
+            <p>Already have an account? <a href="signin.html">Sign In</a></p>
+        </form>
+    </main>
+
+    <script>
+        const signupForm = document.querySelector(".auth-form");
+
+        signupForm.addEventListener("submit", async (e) => {
+            e.preventDefault(); // Empêche le rechargement de la page
+
+            // Récupération des valeurs du formulaire
+            const name = signupForm.querySelector('input[type="text"]').value.trim();
+            const email = signupForm.querySelector('input[type="email"]').value.trim();
+            const password = signupForm.querySelector('input[type="password"]').value;
+
+            // Validation rapide côté client
+            if (!name || !email || !password) {
+                alert("Veuillez remplir tous les champs.");
+                return;
+            }
+
+            try {
+                const res = await fetch("http://localhost:3000/signup", {
+                    method: "POST",
+                    headers: { "Content-Type": "application/json" },
+                    body: JSON.stringify({ name, email, password })
+                });
+
+                // Vérifie si la réponse JSON est valide
+                let data;
+                try {
+                    data = await res.json();
+                } catch (jsonErr) {
+                    console.error("Erreur parsing JSON:", jsonErr);
+                    alert("Erreur serveur : réponse invalide.");
+                    return;
+                }
+
+                // Gestion des réponses
+                if (res.ok) {
+                    alert(data.message || "Utilisateur créé avec succès !");
+                    window.location.href = "signin.html"; // Redirection vers connexion
+                } else {
+                    alert(data.message || "Erreur lors de la création de l'utilisateur.");
+                }
+
+            } catch (err) {
+                console.error("Erreur réseau ou serveur :", err);
+                alert("Erreur réseau ou serveur. Vérifiez que votre backend est bien lancé et accessible sur le port 3000.");
+            }
+        });
+    </script>
+</body>
+
+</html>

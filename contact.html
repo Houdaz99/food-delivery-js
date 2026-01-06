@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | L'Excellence</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+    <script src="auth.js" defer></script>
+     <script src="protect.js" defer></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <script defer src="main.js"></script>
+    
+</head>
+
+<body>
+
+    <header>
+
+        <nav class="navbar flex between wrapper">
+            <a href="index.html" class="logo">L'Excellence.</a>
+
+            <ul class="navlist flex gap-3" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="about.html">About us</a></li>
+                <li><a href="contact.html" class="active">Contacts</a></li>
+            </ul>
+
+            <div class="desktop-action flex gap-2">
+                <a href="#" class="cart-icon">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <span class="cart-value">0</span>
+                </a>
+
+                <!-- Bouton Sign In desktop -->
+
+                <a href="signin.html" class="btn" id="signInBtn">
+                    Sign in &nbsp;<i class="fa-solid fa-arrow-right-from-bracket"></i>
+                </a>
+
+                <!-- Bouton Logout -->
+                <a href="#" class="btn" id="logoutBtn" style="display:none">
+                    Logout &nbsp;<i class="fa-solid fa-arrow-right-from-bracket"></i>
+                </a>
+
+                <a href="#" class="humberger">
+                    <i class="fa-solid fa-bars"></i>
+                </a>
+            </div>
+
+            <ul class="mobile-menu">
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Menu</a></li>
+                <li><a href="#">Services</a></li>
+                <li><a href="#">About us</a></li>
+                <li><a href="#">Contacts</a></li>
+
+                <!-- Bouton Sign In mobile -->
+                <a href="signin.html" class="btn" id="signInBtnMobile">
+                    Sign in &nbsp;<i class="fa-solid fa-arrow-right-from-bracket"></i>
+                </a>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="wrapper p-top" style="padding:5rem 2rem;">
+
+        <!-- SECTION INTRO -->
+        <section class="text-center" style="margin-bottom:4rem;">
+            <h5 style="letter-spacing:.25rem; color:var(--gold-finger); text-transform:uppercase;">Contact Us</h5>
+            <h2 style="font-size:3rem; margin:1rem 0;">Get in Touch</h2>
+            <p class="para m-auto" style="max-width:700px; color:#444; font-size:1.2rem;">
+                We are available for any question, reservation, or special request.
+                Our team is ready to provide you with a luxurious culinary experience.
+            </p>
+        </section>
+
+        <!-- FORM + INFO -->
+        <section class="flex gap-5 align-center" style="flex-wrap:wrap; justify-content:center;">
+
+            <!-- FORMULAIRE -->
+            <form class="input-container"
+                style="flex:1; min-width:300px; max-width:500px; padding:3rem; border-radius:2rem; background:var(--eye-ball); box-shadow:0 20px 60px rgba(0,0,0,0.1); display:flex; flex-direction:column; gap:1.5rem;">
+                <input type="text" placeholder="Your Name" required
+                    style="padding:1rem; border-radius:1rem; border:1px solid #ddd; font-size:1.1rem;">
+                <input type="email" placeholder="Your Email" required
+                    style="padding:1rem; border-radius:1rem; border:1px solid #ddd; font-size:1.1rem;">
+                <textarea placeholder="Your Message" rows="5"
+                    style="padding:1rem; border-radius:1rem; border:1px solid #ddd; font-size:1.1rem; resize:none;"></textarea>
+                <button type="submit" class="btn"
+                    style="margin-top:1rem; padding:1rem 2rem; font-size:1.2rem; border-radius:1.5rem; background:var(--gold-finger); color:var(--pure-white); transition:.3s;">Send
+                    Message</button>
+            </form>
+
+            <!-- INFO CONTACT -->
+            <div class="contact-info"
+                style="flex:1; min-width:300px; max-width:400px; padding:3rem; border-radius:2rem; background:var(--hint-yellow); box-shadow:0 20px 60px rgba(0,0,0,0.1); display:flex; flex-direction:column; gap:1.5rem;">
+                <h5 style="color:var(--gold-finger); text-transform:uppercase; letter-spacing:.25rem;">Our Location</h5>
+                <p style="color:#444; font-size:1.15rem;">123 Luxury Street, Casablanca, Morocco</p>
+
+                <h5
+                    style="color:var(--gold-finger); text-transform:uppercase; letter-spacing:.25rem; margin-top:1.5rem;">
+                    Email & Phone</h5>
+                <p style="color:#444; font-size:1.15rem;">contact@lexcellence.ma</p>
+                <p style="color:#444; font-size:1.15rem;">+212 6 12 34 56 78</p>
+
+                <h5
+                    style="color:var(--gold-finger); text-transform:uppercase; letter-spacing:.25rem; margin-top:1.5rem;">
+                    Opening Hours</h5>
+                <p style="color:#444; font-size:1.15rem;">Mon – Sun: 10:00 AM – 11:00 PM</p>
+            </div>
+
+        </section>
+
+        <!-- GOOGLE MAPS EMBED (OPTIONNEL) -->
+        <section class="mt-5"
+            style="margin-top:4rem; width:100%; height:400px; border-radius:2rem; overflow:hidden; box-shadow:0 20px 60px rgba(0,0,0,0.1);">
+            <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3329.123456789!2d-7.5898432!3d33.5731109!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xdaf7a5c123456789%3A0x123456789abcdef!2sCasablanca%2C+Morocco!5e0!3m2!1sen!2sma!4v1680000000000!5m2!1sen!2sma"
+                width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+        </section>
+        <div class="cart-tab">
+            <h4>Your Cart</h4>
+            <div class="cart-list">
+                <!-- Les items du panier seront générés par JS -->
+            </div>
+            <div class="total-container">
+                <h4>Total:</h4>
+                <h4 class="cart-total">0.00$</h4>
+            </div>
+            <div class="btn-container flex gap-2">
+                <a href="#" class="btn close-btn">Close</a>
+                <a href="#" class="btn">Check Out</a>
+            </div>
+        </div>
+
+    </main>
+
+</body>
+
+</html>
